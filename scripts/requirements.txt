@@ -1,2 +1,2 @@
-geopandas>=1.2.0
+geopandas>=1.2.1
 requests>=2.34.2
